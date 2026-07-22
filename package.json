@@ -14,6 +14,7 @@
     "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test",
     "demo": "tsx scripts/demo.ts",
+    "capture:demo": "tsx scripts/capture_demo.ts",
     "package": "tsx scripts/package_release.ts",
     "release-check": "tsx scripts/release_check.ts",
     "verify": "npm run lint && npm run typecheck && npm run test:coverage && npm run test:e2e && npm run build"

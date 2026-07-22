@@ -4,6 +4,8 @@
 
 **Status:** v0.1.0. The project is built for PMs, designers, engineers, and DevRel teams who need a shared, inspectable API narrative—not a replacement for a full API gateway or production mock platform.
 
+![Task API create journey storyboard](docs/assets/storyboard.png)
+
 ## Quick start
 
 ```bash
