@@ -11,4 +11,4 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm audit --audit-level=high
-      - run: git grep -nEi '(api[_-]?key|secret|token)\\s*[:=]\\s*["'"'][^"'"']{8,}' -- ':!examples/**' || true
+      - run: git grep -nEi "(api[_-]?key|secret|token)[[:space:]]*[:=][[:space:]]*['\"][^'\"]{8,}" -- ':!examples/**' || true
