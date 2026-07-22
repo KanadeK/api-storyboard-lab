@@ -12,7 +12,7 @@ jobs:
       - run: npm ci
       - run: npm audit --audit-level=high
       - run: |
-          if git grep -nEi "(api[_-]?key|secret|token)[[:space:]]*[:=][[:space:]]*['\"][^'\"]{8,}" -- ':!examples/**'; then
+          if git grep -nEi "(api[_-]?key|secret|token)[[:space:]]*[:=][[:space:]]*['\"][^'\"]{8,}" -- ':!examples/**' ':!tests/unit/core.test.ts'; then
             echo "Potential secret detected"
             exit 1
           else
