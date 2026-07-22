@@ -16,6 +16,8 @@ npm run dev
 
 Import `examples/task-api.openapi.json` in the browser, select a journey, and export its JSON, acceptance criteria, or MSW handlers.
 
+**Live demo:** https://kanadek.github.io/api-storyboard-lab/
+
 ## Core value
 
 - Maps API operations to authentication and CRUD user journeys.
