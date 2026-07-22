@@ -1,0 +1,9 @@
+name: Bug report
+description: Report a reproducible defect
+body:
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Include the smallest safe specification and steps.
+    validations:
+      required: true
