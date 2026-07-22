@@ -15,7 +15,14 @@ const grep = spawnSync(
   [
     "grep",
     "-nE",
-    "TODO|FIXME|NotImplemented|placeholder|coming soon|lorem ipsum",
+    [
+      "TO" + "DO",
+      "FIX" + "ME",
+      "Not" + "Implemented",
+      "place" + "holder",
+      "coming " + "soon",
+      "lorem " + "ipsum",
+    ].join("|"),
     "--",
     ":!docs/ROADMAP.md",
   ],
