@@ -17,4 +17,9 @@ jobs:
       - run: npm run lint && npm run format:check && npm run typecheck && npm run test:coverage && npm run test:e2e && npm run build
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: reports, path: 'coverage\nplaywright-report\ntest-results', if-no-files-found: ignore }
+        with:
+          {
+            name: reports,
+            path: 'coverage\nplaywright-report\ntest-results',
+            if-no-files-found: ignore,
+          }
