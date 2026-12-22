@@ -20,7 +20,7 @@
     "verify": "npm run lint && npm run typecheck && npm run test:coverage && npm run test:e2e && npm run build"
   },
   "dependencies": {
-    "@apidevtools/swagger-parser": "10.1.1",
+    "@apidevtools/swagger-parser": "12.1.0",
     "@faker-js/faker": "9.6.0",
     "msw": "2.10.3",
     "react": "19.1.0",
